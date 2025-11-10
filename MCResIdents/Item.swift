@@ -2,7 +2,7 @@
 //  Item.swift
 //  MCResIdents
 //
-//  Created by Ntombifuthi on 10/23/25.
+//  Created by Ian. T. Dzingira on 10/23/25.
 //
 
 import Foundation
